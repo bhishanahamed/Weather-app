@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- Search -->
+  <div class="search-box">
+    <input type="text" id="cityInput" placeholder="Enter Location">
+    <button onclick="getWeather()">🔍</button>
+    <button onclick="getLocation()">📍</button>
+  </div>
+
+  <!-- Card -->
+  <div class="card">
+    <h1 style="text-align: center;">Your Location</h1>
+
+    <p id="cityName"><i class="fa-solid fa-location-dot"></i>--</p>
+    <p id="date"><i class="fa-regular fa-calendar"></i>--</p>
+
+    <div class="temp">
+      <h2 id="temp">--°C</h2>
+      <div id="icon" class="weather-icon"></div>
+    </div>
+
+    <h3 id="condition">--</h3>
+
+    <div class="details">
+      <p>Humidity: <span id="humidity"></span></p>
+      <p>Wind speed : <span id="wind"></span></p>
+    </div>
+
+    <!-- Forecast -->
+    <div id="forecast" class="forecast"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
